@@ -1,6 +1,6 @@
 # ADOcare Project Documentation
 
 - [Onboarding](Onboarding)
-- [Components](Architecture)
+- [Components](Components)
 - [API Endpoints](API)
 - [Backend/Algorithms](Backend)
