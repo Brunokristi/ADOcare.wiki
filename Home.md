@@ -1,7 +1,6 @@
-# Project Documentation
+# ADOcare Project Documentation
 
-Welcome to our internal docs!
-
-- [Architecture](Architecture)
+- [Onboarding](Onboarding)
+- [Components](Architecture)
 - [API Endpoints](API)
-- [Setup Guide](Setup)
+- [Backend/Algorithms](Backend)
